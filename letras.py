@@ -59,7 +59,7 @@ def generate_new_entries(file_line):
 	# If the word has a comma, it means that it has two genders and
 	# two diferent dict entries for them have to be created.
 	# Example: "camarero, ra"
-	if "," in line:
+	if ", " in line:
 		male_word = line.split(",")[0]
 		if male_word[-1:] in ["E", "O"]:
 			female_word = male_word[:-1] + "A"
